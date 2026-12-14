@@ -5,7 +5,7 @@ import os
 from flask import Flask
 from threading import Thread
 
-TOKEN = os.getenv("MTU4MTk3OTU4MzkwODE1NTQ4Ng.GcjPFs.TGI9LAXz8qFKuVXeiLFt4F7Ea2TMbqA6QfVGr8")
+TOKEN = os.getenv("MTU4MTk3OTU4MzkwODE1NTQ4Ng.Glh_pM.4Qfz2LeqTg28Ybu7PItIHhYnyxbfrwMCHp6nyQ")
 AVATAR_CHANNEL_ID = 1581983836630163527
 
 # Keep Alive for Render
