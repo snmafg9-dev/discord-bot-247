@@ -2,7 +2,7 @@ import discord
 from discord.ext import commands
 from discord import ui
 
-TOKEN = "MTU4MTk3OTU4MzkwODE1NTQ4Ng.GlazJG.D_cSXYof69K1VJAkT4VJqpxy6LKrjNo4l_O8RE"
+TOKEN = "MTU4MTk3OTU4MzkwODE1NTQ4Ng.GcjPFs.TGI9LAXz8qFKuVXeiLFt4F7Ea2TMbqA6QfVGr8"
 AVATAR_CHANNEL_ID = 1581983836630163527
 
 intents = discord.Intents.default()
